@@ -98,4 +98,4 @@ python CorrelationMatrixVisualizer_v2.py
 
 *(On Windows, you can rename the file extension to `.pyw` if you prefer launching it without a console window.)*
 
-© Data Animal 2025
+**© Data Animal 2025**
